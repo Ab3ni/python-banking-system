@@ -1,1 +1,4 @@
-bank.db'n__pycache__/'n.pytest_cache/'n.venv/'n
+bank.db
+__pycache__/
+.pytest_cache/
+.venv/
