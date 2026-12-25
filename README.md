@@ -63,7 +63,7 @@ python -m pytest -v
 
 ## Roadmap
 
-- [ ] FastAPI version with login tokens
+- [x] REST API version with FastAPI and login tokens: [banking-api-fastapi](https://github.com/Ab3ni/Banking-API-FastAPI)
 - [ ] Admin option to unlock accounts
 - [ ] Docker setup
 
